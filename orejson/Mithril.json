@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Mithril",
+    "block_resistance": 0.72,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 4.8,
+    "block_strength": 10,
+    "xp_amount": 360
+}

@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Doritium",
+    "block_resistance": 1,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 4,
+    "block_strength": 4,
+    "xp_amount": 90
+}

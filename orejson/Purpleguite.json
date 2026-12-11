@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Purpleguite",
+    "block_resistance": 1,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 2.3,
+    "block_strength": 3.5,
+    "xp_amount": 100
+}

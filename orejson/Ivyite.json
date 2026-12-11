@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Ivyite",
+    "block_resistance": 0.1,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 0.2,
+    "block_strength": 35,
+    "xp_amount": 1000
+}

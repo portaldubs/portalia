@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Bananite",
+    "block_resistance": 1.69,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 3.7,
+    "block_strength": 2,
+    "xp_amount": 69
+}

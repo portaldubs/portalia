@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Gumium",
+    "block_resistance": 0.9,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 5.5,
+    "block_strength": 8,
+    "xp_amount": 102
+}

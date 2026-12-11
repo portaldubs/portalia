@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Penicium",
+    "block_resistance": 1.69,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 5.69420,
+    "block_strength": 2,
+    "xp_amount": 69
+}

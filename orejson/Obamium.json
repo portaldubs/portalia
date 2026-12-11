@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Obamium",
+    "block_resistance": 0.4,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 1.2,
+    "block_strength": 11,
+    "xp_amount": 650
+}

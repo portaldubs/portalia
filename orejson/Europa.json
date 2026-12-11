@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Europa",
+    "block_resistance": 0.6,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 2.2,
+    "block_strength": 8,
+    "xp_amount": 240
+}

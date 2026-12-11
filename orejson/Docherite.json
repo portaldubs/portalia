@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Docherite",
+    "block_resistance": 0.05,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 0.1,
+    "block_strength": 45,
+    "xp_amount": 1500
+}

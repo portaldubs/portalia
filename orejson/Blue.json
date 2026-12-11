@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Blue",
+    "block_resistance": 0.7,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 3.21,
+    "block_strength": 8,
+    "xp_amount": 120
+}

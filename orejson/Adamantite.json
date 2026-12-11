@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Adamantite",
+    "block_resistance": 0.5,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 3.3,
+    "block_strength": 5,
+    "xp_amount": 77
+}

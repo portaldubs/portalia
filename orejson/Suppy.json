@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Suppy",
+    "block_resistance": 0.01,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 0.001,
+    "block_strength": 69,
+    "xp_amount": 4004
+}

@@ -1,0 +1,10 @@
+{
+    "mod_id": "portalia",
+    "block_name": "Ultramarine",
+    "block_resistance": 1,
+    "block_material": "ore",
+    "block_type": "ORE-SOLID",
+    "base_chance": 0.3,
+    "block_strength": 12,
+    "xp_amount": 320
+}
